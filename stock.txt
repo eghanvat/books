@@ -1,0 +1,42 @@
+
+Stage 1: Before Listing (Private Capital)
+
+1. Bootstrapping: Founders use their own personal savings and business revenue to fund growth.
+2. Angel Investors: High-net-worth individuals invest their personal money in early-stage startups in exchange for equity.
+3. Venture Capital (VC): Investment firms pool money from institutions/investors to fund high-growth startups in exchange for equity.
+4. Private Equity (PE): Institutional funds invest large amounts of capital into mature private (or sometimes public) companies for a significant ownership stake.
+
+Stage 2: Public Equity & Share-Based Capital (Dilutive)
+
+5. IPO (Initial Public Offering): A private company sells shares to the general public for the first time and gets listed on a stock exchange.
+6. FPO (Follow-on Public Offer): An already listed company issues additional new shares to the public to raise more capital.
+7. OFS (Offer for Sale): Promoters or existing large shareholders sell their own shares directly to the public on the stock exchange (Note: the money goes to the selling shareholders rather than the company, though it is a major public market mechanism).
+8. Rights Issue: Offering new shares directly to existing shareholders at a discounted price, 
+    in proportion to the shares they already hold.
+9. QIP (Qualified Institutional Placement): Issuing shares or convertible securities directly to large institutional buyers (mutual funds, banks, FPIs) without lengthy public-issue paperwork.
+10. Preferential Allotment: Issuing shares or warrants in bulk to a select group of investors (such as promoters, PE firms, or strategic partners) at a pre-determined price.
+11. Private Placement: Selling securities privately to a closed group of selected investors (capped at 200 persons per financial year in India) rather than the open market.
+12. Share Warrants: Instruments issued (usually to promoters or strategic investors) giving the holder the right to buy shares at a fixed price within a set period (e.g., 18 months) upon paying an upfront deposit.
+13. ADR / GDR (American / Global Depository Receipts): Raising foreign capital by issuing depository receipts backed by domestic shares on international exchanges (such as the NYSE or London Stock Exchange).
+
+Stage 3: Hybrid Capital (Starts as Debt, Can Become Equity)
+
+14. Convertible Debentures (CCDs / OCDs): Debentures that pay fixed interest and later convert into equity shares—either Compulsorily (CCD) or Optionally (OCD)—at a pre-agreed ratio or price.
+15. FCCBs (Foreign Currency Convertible Bonds): Bonds issued in a foreign currency that pay fixed interest and give the investor the option to convert them into equity shares later.
+16. Preference Shares: Shares that pay a fixed dividend before common shareholders get paid, and can sometimes be convertible into regular equity shares.
+
+Stage 4: Pure Debt Capital (Non-Dilutive Borrowing)
+
+17. Non-Convertible Debentures (NCDs): Fixed-interest debt securities issued to retail or institutional investors for a set period that cannot be converted into shares.
+18. Corporate Bonds: Long-term debt instruments (often issued by large corporations or PSUs) to raise money from institutional and retail investors at a fixed or floating interest rate.
+19. Commercial Paper (CP): Short-term, unsecured promissory notes (maturity of 7 days to 1 year) issued by top-rated companies to meet immediate working capital needs.
+20. Term Loans / Bank Credit: Direct borrowing from domestic commercial banks or non-banking financial companies (NBFCs) for expansion or working capital.
+21. External Commercial Borrowings (ECBs): Loans or credit raised by Indian companies directly from foreign banks, international financial institutions, or foreign equity holders.
+22. Fixed Deposits (Corporate FDs): Raising money directly from the public for a fixed tenure at a fixed interest rate without issuing tradable securities.
+
+
+Credit Rating Agencies
+CRISIL, ICRA, or CARE 
+
+Non-Convertible Debentures (NCDs)
+secured/unsecured
