@@ -1,0 +1,66 @@
+Sarpanch / Pradhan
+Up-Sarpanch / Up-Pradhan
+Panch (Ward members)
+
+Panchayat Secretary (Sachiv / Gram Sevak)
+
+Roads
+Water
+Gutter
+Street Lights
+Community Buildings
+Kachra
+Public toilets
+Vector Control: Fogging for mosquitoes, cleaning stagnant ponds, and bleaching water sources during monsoon seasons to prevent outbreaks like dengue or malaria.
+
+
+Rural Employment & Local Assets (MGNREGA)
+
+A massive chunk of village money flows through the Mahatma Gandhi National Rural Employment Guarantee Act (MGNREGA), which pays villagers daily wages to build public assets:
+• Digging and desilting village ponds (talabs) and check dams for irrigation and groundwater recharge.
+• Building unpaved farm tracks (chak roads) connecting fields to main roads.
+• Planting trees along roadsides and common land.
+• Leveling land for small and marginal farmers.
+
+
+Education, Nutrition & Welfare Support
+
+While the Panchayat doesn't directly pay schoolteachers or doctors, it funds the local facilities:
+• Schools & Anganwadis: Repairing primary school roofs, boundary walls, playgrounds, and Anganwadi (mother-and-child care) centers, plus monitoring mid-day meals.
+• Beneficiary Selection: Identifying and verifying which villagers qualify for central/state subsidies—such as free housing (PM Awas Yojana), old-age/widow pensions, and ration cards.
+
+Money From :
+• Central & State Grants (80%–90%+): The bulk comes from the Central Finance Commission (divided into "Untied" funds for general needs and "Tied" funds strictly for water and sanitation) plus state government grants.
+• Own Source Revenue (OSR): A small portion raised locally through house taxes, water fees, shop rents, and leasing out village ponds for fish farming.
+
+Corruption at the Gram Panchayat level usually happens through inflated billing, ghost beneficiaries, substandard construction materials, and commission cuts split between local officials, contractors, and block-level bureaucrats.
+Because every rupee has to be accounted for on paper—especially with digital portals and geo-tagged photos—the schemes usually revolve around gaming the paperwork rather than simply pocketing raw cash.
+
+1. Inflated Bills & Substandard Materials (The "PC" System)
+
+In many states, there is an informal "Percentage" (PC) system where a fixed cut of a project's budget is quietly skimmed before work even begins:
+• Fake Quotations: When buying streetlights, handpump parts, or cement, the Sarpanch and Panchayat Secretary (Sachiv) submit inflated vendor invoices—for example, billing ₹8,000 for a solar streetlight that actually cost ₹3,500.
+• Watered-Down Construction: Roads and drains are built using less cement and cheaper gravel than approved in the technical estimate. The road looks fine during inspection and photo verification, then washes away after one or two monsoons—allowing them to bill for "repairs" a couple of years later.
+• The Kickback Chain: To get technical estimates approved and payments cleared without audit objections, a cut is often shared upward with the Junior Engineer (JE), Block Development Officer (BDO), and accounting staff.
+
+2. MGNREGA Wage & Muster Roll Frauds
+
+Because MGNREGA is a massive source of daily wage funds, it is one of the most commonly exploited schemes:
+• Ghost Workers: Fake job cards are created in the names of relatives, people who have migrated to cities, or even deceased residents. Wages are transferred to their bank accounts (which the middleman or Sarpanch controls via ATM cards or local banking correspondents) and withdrawn without any work being done.
+• Using Machines Instead of Manual Labor: MGNREGA strictly bans heavy machinery like JCB excavators so poor villagers get manual labor wages. A common trick is to dig a pond overnight using a rented JCB for a fraction of the cost, then forge attendance sheets (muster rolls) claiming 100 villagers worked on it for two weeks.
+• Duplicate Billing: Taking photos of the same pond or dirt road from different angles, or slightly altering the project name, to claim funds for the exact same piece of work across two different financial years.
+
+3. Welfare Gatekeeping & Bribes ("Cut Money")
+
+Because the Panchayat verifies who qualifies for government benefits, locals often have to pay informal fees to get their names on the list:
+• Housing Schemes (PM Awas Yojana): Villagers approved for free housing grants (often ₹1.2 lakh or more) are sometimes forced to pay a ₹10,000–₹20,000 "cut" to the middleman or local leader to release each installment.
+• Pensions & Ration Cards: Demanding small bribes to process paperwork for widow pensions, old-age pensions, or BPL (Below Poverty Line) ration cards, or approving ineligible relatives instead of poor families.
+
+4. Fake Maintenance & Event Expenses
+
+• Non-Existent Repairs: Repeatedly billing small amounts for "handpump repairs," "drain cleaning," or "bleaching powder" that never happened, since small maintenance expenses are harder for auditors to verify months later.
+• Inflated Gram Sabha / Event Costs: Showing fake bills for tent rentals, chairs, refreshments, and stationery for village meetings or national holiday celebrations.
+
+Why It Gets Caught (or Doesn't)
+
+To counter this, the government now mandates geo-tagged before-and-after photos, Direct Benefit Transfers (DBT) straight into workers' bank accounts, and digital signatures from both the Sarpanch and the government-appointed Sachiv. However, when the Sarpanch, Sachiv, and local Junior Engineer collude—and villagers fear losing future welfare benefits if they speak up—paperwork can still be made to look spotless.
