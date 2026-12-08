@@ -2,3 +2,9 @@
 • 1 Development Block: ~60 to 100 Gram Panchayats — overseen administratively by the BDO and politically by the Block Pramukh.
 • 1 Vidhan Sabha (MLA seat): ~2 to 3 Blocks (~150–300 villages) — led by the Vidhayak (MLA).
 • 1 Lok Sabha (MP seat): ~5 Vidhan Sabhas (~1,000–1,500 villages) — led by the Sansad (MP)
+
+
+• Village level: 1 Pradhan + 1 Sachiv
+• Block level: 1 Block Pramukh + 1 BDO
+• District level: 1 Zila Panchayat Adhyaksh + 1 DM / CDO
+• MLA level: 1 MLA sits above the Block tier, dealing with 2 to 3 BDOs simultaneously.
